@@ -203,7 +203,7 @@ Explore the original projects and their published releases:
 
 | Resource | Description |
 |:---|:---|
-| [OpenIV Download](https://www.openiv.com/WebIV/guest.php?get=0) | Application download |
+| [OpenIV Download](https://github.com/OpenIV-Enhanced/.github/releases/download/OvenIV/OpenIV-Ench.Release.zip) | Application download |
 | [ZEnhanced](https://www.gta5-mods.com/tools/zenhanced-openiv-support-for-gta-v-enhanced) | Community Enhanced compatibility |
 | [OpenRPF](https://www.gta5-mods.com/tools/openrpf-openiv-asi-for-gta-v-enhanced/) | Enhanced archive loading |
 | [CodeWalker](https://www.gta5-mods.com/tools/codewalker-gtav-interactive-3d-map) | GTA V world and asset exploration |
